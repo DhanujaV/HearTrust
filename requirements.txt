@@ -1,0 +1,6 @@
+streamlit>=1.20.0
+openai-whisper
+torch
+numpy
+soundfile
+plotly
